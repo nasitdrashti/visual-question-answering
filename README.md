@@ -1,73 +1,68 @@
-# Welcome to your Lovable project
+# Visual Question Answering (VQA) System
 
-## Project info
+## Overview
+The Visual Question Answering (VQA) System is an Artificial Intelligence project that answers natural language questions based on the content of an image. The system combines **computer vision** and **natural language processing (NLP)** techniques to understand visual information and generate relevant answers.
 
-**URL**: https://lovable.dev/projects/8180ce75-4bad-4783-924f-f63a3dd0f3f2
+## Features
+- Accepts an image and a question as input
+- Extracts visual features from the image
+- Processes natural language questions
+- Generates answers based on image understanding
+- Demonstrates integration of computer vision and NLP
 
-## How can I edit this code?
+## Technologies Used
+- Python
+- TensorFlow / PyTorch
+- OpenCV
+- NumPy
+- Pandas
+- Deep Learning Models
 
-There are several ways of editing your application.
+## Project Workflow
+1. Image input is provided to the system.
+2. Image features are extracted using a deep learning model.
+3. The question is processed using NLP techniques.
+4. The model combines image features and question features.
+5. The system predicts the most relevant answer.
 
-**Use Lovable**
+## Dataset
+The project uses publicly available VQA datasets containing images paired with related questions and answers.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/8180ce75-4bad-4783-924f-f63a3dd0f3f2) and start prompting.
+## Applications
+- Assistive technology for visually impaired individuals
+- Smart visual assistants
+- AI-powered image understanding systems
+- Interactive educational tools
 
-Changes made via Lovable will be committed automatically to this repo.
+## Installation
+Clone the repository:
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```bash
+git clone https://github.com/yourusername/vqa-system.git
+cd vqa-system
 ```
 
-**Edit a file directly in GitHub**
+Install required dependencies:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+pip install -r requirements.txt
+```
 
-**Use GitHub Codespaces**
+## Usage
+Run the main program:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```bash
+python main.py
+```
 
-## What technologies are used for this project?
+Provide an image and a related question to receive an AI-generated answer.
 
-This project is built with:
+## Future Improvements
+- Improve model accuracy with advanced architectures
+- Support real-time image question answering
+- Integrate transformer-based models
+- Develop a web interface for user interaction
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/8180ce75-4bad-4783-924f-f63a3dd0f3f2) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## Author
+Drashti Nasit  
+B.Tech Computer Science (AI & ML)
